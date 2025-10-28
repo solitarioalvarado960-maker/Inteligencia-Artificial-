@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Realidad Virtual y Aumentada — Futuro Profesional</title>
+<style>
+/* RESET Y ESTILOS GENERALES */
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth;}
+body{font-family:'Segoe UI',Arial,sans-serif;background:#0a0a0a;color:#f0f8ff;overflow-x:hidden;position:relative;}
+header{position:sticky;top:0;background:rgba(0,0,0,0.95);text-align:center;padding:25px 20px;z-index:10;border-bottom:4px solid #cc66ff;box-shadow:0 0 6px #cc66ff;}
+header h1{font-size:3rem;color:#cc66ff;text-shadow:0 0 3px #cc66ff,0 0 6px #cc66ff;}
+header p{opacity:0.9;color:#cc66ff;text-shadow:0 0 2px #cc66ff;}
+nav ul{display:flex;justify-content:center;flex-wrap:wrap;gap:15px;list-style:none;margin-top:10px;}
+nav a{color:#cc66ff;text-decoration:none;font-weight:600;padding:8px 14px;border-radius:6px;transition:0.3s;text-shadow:0 0 2px #cc66ff;}
+nav a:hover{background:rgba(204,102,255,0.2);transform:scale(1.05);text-shadow:0 0 4px #cc66ff;}
+
+/* SECCIONES */
+section{padding:60px 20px;max-width:1200px;margin:auto;opacity:0;transform:translateY(50px);transition:opacity 1s ease-out, transform 1s ease-out;}
+section.visible{opacity:1;transform:translateY(0);}
+section h2{text-align:center;color:#cc66ff;margin-bottom:25px;font-size:2rem;text-shadow:0 0 3px #cc66ff,0 0 6px #cc66ff;}
+section p, section ul, section li{margin-bottom:12px;line-height:1.8;}
+section{scroll-margin-top:120px;}
+.section-highlight{box-shadow:0 0 20px #cc66ff,0 0 35px #cc66ff inset;transition:box-shadow 0.5s ease-in-out;}
+
+/* GRID Y TARJETAS */
+.grid{display:flex;flex-wrap:wrap;justify-content:center;gap:25px;}
+.tarjeta{background:rgba(204,102,255,0.1);backdrop-filter:blur(12px);border-radius:16px;padding:25px;width:320px;text-align:center;transition:0.5s;box-shadow:0 0 6px #cc66ff;}
+.tarjeta img{width:90px;height:90px;margin-bottom:12px;transition:0.3s;}
+.tarjeta:hover{transform:translateY(-8px) scale(1.05);box-shadow:0 0 12px #cc66ff,0 0 18px #cc66ff;}
+
+/* FORMULARIO */
+form{display:flex;flex-direction:column;gap:12px;max-width:500px;margin:0 auto;background:rgba(204,102,255,0.05);padding:30px;border-radius:16px;backdrop-filter:blur(12px);box-shadow:0 0 6px #cc66ff;}
+label{font-weight:600;color:#cc66ff;text-shadow:0 0 2px #cc66ff;}
+input,textarea{padding:12px;border:1px solid #cc66ff;border-radius:8px;background:rgba(255,255,255,0.05);color:white;}
+input:focus,textarea:focus{border-color:#d699ff;outline:none;box-shadow:0 0 6px #cc66ff;}
+button{background:#cc66ff;color:black;border:none;padding:12px;border-radius:8px;cursor:pointer;font-weight:700;transition:0.3s;box-shadow:0 0 6px #cc66ff;}
+button:hover{background:#d699ff;transform:scale(1.05);box-shadow:0 0 12px #cc66ff;}
+
+/* FOOTER */
+footer{text-align:center;background:rgba(0,0,0,0.95);color:#cc66ff;padding:25px;border-top:4px solid #cc66ff;margin-top:40px;box-shadow:0 0 6px #cc66ff;}
+
+/* LOGOS */
+.logos{display:flex;justify-content:center;flex-wrap:wrap;gap:25px;margin-top:20px;}
+.logos img{width:100px;height:100px;background:#111;padding:12px;border-radius:16px;transition:0.3s;cursor:pointer;box-shadow:0 0 6px #cc66ff;}
+.logos img:hover{transform:scale(1.15);box-shadow:0 0 12px #cc66ff;}
+
+/* PARTICULAS */
+canvas#particles{position:fixed;top:0;left:0;width:100%;height:100%;z-index:-1;}
+@media(max-width:768px){nav ul{flex-direction:column;}.tarjeta{width:90%;}.logos img{width:80px;height:80px;}}
+</style>
+</head>
+<body>
+<canvas id="particles"></canvas>
+
+<header>
+<h1>Realidad Virtual y Aumentada</h1>
+<p>Explorando el Futuro Digital</p>
+<nav>
+<ul>
+<li><a href="#inicio">Inicio</a></li>
+<li><a href="#historia">Historia</a></li>
+<li><a href="#tipos">Tipos y Tecnologías</a></li>
+<li><a href="#aplicaciones">Aplicaciones</a></li>
+<li><a href="#impacto">Impacto y Futuro</a></li>
+<li><a href="#contacto">Contacto</a></li>
+</ul>
+</nav>
+</header>
+
+<section id="inicio">
+<h2>¿Qué es la Realidad Virtual y Aumentada?</h2>
+<p>La <strong>Realidad Virtual (VR)</strong> permite sumergirse en entornos completamente digitales, generando experiencias interactivas que simulan la realidad. La <strong>Realidad Aumentada (AR)</strong> combina elementos virtuales con el mundo físico, enriqueciendo la información percibida y ofreciendo herramientas innovadoras para educación, medicina, entretenimiento y diseño industrial.</p>
+<p>Estas tecnologías han avanzado rápidamente gracias al desarrollo de sensores, cámaras 3D, gafas inteligentes, y algoritmos de rastreo espacial y de movimiento, creando experiencias más inmersivas y precisas que nunca.</p>
+<div class="logos">
+<img src="https://cdn-icons-png.flaticon.com/512/2950/2950673.png" alt="VR Icono">
+<img src="https://cdn-icons-png.flaticon.com/512/744/744465.png" alt="AR Icono">
+<img src="https://cdn-icons-png.flaticon.com/512/1016/1016792.png" alt="Tecnología">
+</div>
+</section>
+
+<section id="historia">
+<h2>Historia de VR y AR</h2>
+<p>Desde los años 60, la realidad virtual y aumentada han evolucionado desde sistemas básicos de simulación hasta plataformas inmersivas avanzadas. Durante los años 90, los videojuegos VR aparecieron como prototipos limitados por la tecnología. Con la llegada de smartphones y sensores avanzados, la AR comenzó a popularizarse y la VR se perfeccionó con dispositivos comerciales como Oculus Rift y HTC Vive. Actualmente, VR y AR están integradas en educación, medicina, diseño industrial, entretenimiento y comunicación global.</p>
+<ul>
+<li><strong>1960s:</strong> Primeras gafas VR y sistemas de simulación.</li>
+<li><strong>1990s:</strong> Videojuegos y prototipos de AR.</li>
+<li><strong>2000s:</strong> AR en smartphones y tablets.</li>
+<li><strong>2010s:</strong> Dispositivos comerciales VR como Oculus Rift y HoloLens.</li>
+<li><strong>2020s:</strong> Expansión en educación, medicina, industria y entretenimiento.</li>
+</ul>
+</section>
+
+<section id="tipos">
+<h2>Tipos y Tecnologías</h2>
+<p>Existen múltiples tipos de VR y AR que se diferencian por su inmersión, interacción y dispositivos:</p>
+<ul>
+<li><strong>VR Inmersiva:</strong> Totalmente digital, usando gafas y controladores para interacción completa.</li>
+<li><strong>VR de escritorio:</strong> Simulaciones accesibles desde PC o consolas sin sensores avanzados.</li>
+<li><strong>AR basada en marcador:</strong> Reconocimiento de imágenes para mostrar información digital sobre objetos reales.</li>
+<li><strong>AR sin marcador:</strong> Integración de objetos digitales en el mundo real sin necesidad de marcadores físicos.</li>
+<li><strong>MR (Realidad Mixta):</strong> Combinación de VR y AR para interactuar simultáneamente con objetos reales y virtuales.</li>
+<li><strong>Dispositivos:</strong> Oculus Rift, HTC Vive, HoloLens, Magic Leap, smartphones y tablets modernas.</li>
+</ul>
+</section>
+<section id="aplicaciones">
+<h2>Aplicaciones de VR y AR</h2>
+<div class="grid">
+<div class="tarjeta">
+<img src="https://cdn-icons-png.flaticon.com/512/3595/3595453.png" alt="Videojuegos">
+<h3>Videojuegos</h3>
+<p>Experiencias inmersivas que transportan al jugador a mundos digitales completos, con interacción en 3D, sensores de movimiento y gráficos hiperrealistas.</p>
+</div>
+<div class="tarjeta">
+<img src="https://cdn-icons-png.flaticon.com/512/2965/2965567.png" alt="Medicina">
+<h3>Medicina</h3>
+<p>Simulaciones quirúrgicas, entrenamiento médico interactivo y diagnósticos asistidos mediante AR, mejorando precisión y reduciendo riesgos.</p>
+</div>
+<div class="tarjeta">
+<img src="https://cdn-icons-png.flaticon.com/512/3050/3050603.png" alt="Educación">
+<h3>Educación</h3>
+<p>Clases interactivas, laboratorios virtuales y aprendizaje práctico en ciencias, historia y arte, aumentando la retención y motivación de los estudiantes.</p>
+</div>
+<div class="tarjeta">
+<img src="https://cdn-icons-png.flaticon.com/512/2910/2910762.png" alt="Industria">
+<h3>Industria</h3>
+<p>Simulación de procesos industriales, mantenimiento remoto, diseño de productos y optimización de procesos mediante entornos virtuales y AR.</p>
+</div>
+<div class="tarjeta">
+<img src="https://cdn-icons-png.flaticon.com/512/3144/3144713.png" alt="Entretenimiento">
+<h3>Entretenimiento</h3>
+<p>Conciertos virtuales, cine interactivo y experiencias inmersivas que combinan elementos digitales con el mundo real para entretenimiento de alta calidad.</p>
+</div>
+</div>
+</section>
+
+<section id="impacto">
+<h2>Impacto y Futuro de VR y AR</h2>
+<p>La integración de VR y AR está transformando sectores clave:</p>
+<ul>
+<li><strong>Educación:</strong> Experiencias inmersivas, aprendizaje práctico y remoto en laboratorios virtuales.</li>
+<li><strong>Medicina:</strong> Entrenamiento quirúrgico, diagnóstico asistido por AR y visualización de órganos en 3D.</li>
+<li><strong>Industria:</strong> Simulación de procesos, mantenimiento predictivo y diseño de productos con mayor precisión.</li>
+<li><strong>Entretenimiento:</strong> Experiencias interactivas, videojuegos hiperrealistas y eventos virtuales en tiempo real.</li>
+<li><strong>Turismo:</strong> Exploración virtual de destinos remotos con AR y VR, generando experiencias únicas.</li>
+<li><strong>Marketing:</strong> Publicidad interactiva y personalizada mediante realidad aumentada.</li>
+<li><strong>Futuro:</strong> La combinación de IA y VR/AR permitirá entornos más inteligentes, personalizados y accesibles, transformando la vida cotidiana.</li>
+</ul>
+</section>
+
+<section id="contacto">
+<h2>Contacto</h2>
+<p>Si deseas comunicarte conmigo, llena el siguiente formulario:</p>
+<form action="mailto:tucorreo@ejemplo.com" method="post" enctype="text/plain">
+<label>Nombre:</label>
+<input type="text" name="nombre" required>
+<label>Correo:</label>
+<input type="email" name="correo" required>
+<label>Mensaje:</label>
+<textarea name="mensaje" rows="4" required></textarea>
+<button type="submit">Enviar</button>
+</form>
+</section>
+
+<footer>
+<p>Alumno: </p>
+<p>Proyecto Individual — Tecnologías Web 2025</p>
+<p>Complejo Educativo Marcos Gómez Núñez</p>
+</footer>
+
+<script>
+// Animación de aparición de secciones
+const sections = document.querySelectorAll('section');
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting){
+      entry.target.classList.add('visible');
+    }
+  });
+},{threshold:0.2});
+sections.forEach(section => observer.observe(section));
+
+// Highlight al usar el índice
+document.querySelectorAll('nav a').forEach(link => {
+  link.addEventListener('click', e => {
+    e.preventDefault();
+    const targetId = link.getAttribute('href').substring(1);
+    const targetSection = document.getElementById(targetId);
+    targetSection.scrollIntoView({behavior:'smooth'});
+    document.querySelectorAll('section').forEach(sec => sec.classList.remove('section-highlight'));
+    targetSection.classList.add('section-highlight');
+    setTimeout(()=>{targetSection.classList.remove('section-highlight');},2000);
+  });
+});
+
+// Partículas de fondo
+const canvas = document.getElementById('particles');
+const ctx = canvas.getContext('2d');
+canvas.width = window.innerWidth;
+canvas.height = window.innerHeight;
+
+let particlesArray = [];
+class Particle{
+  constructor(){
+    this.x = Math.random()*canvas.width;
+    this.y = Math.random()*canvas.height;
+    this.size = Math.random()*2+1;
+    this.speedX = Math.random()*1-0.5;
+    this.speedY = Math.random()*1-0.5;
+  }
+  update(){this.x += this.speedX; this.y += this.speedY;
+    if(this.x>canvas.width)this.x=0;
+    if(this.x<0)this.x=canvas.width;
+    if(this.y>canvas.height)this.y=0;
+    if(this.y<0)this.y=canvas.height;
+  }
+  draw(){ctx.fillStyle='rgba(204,102,255,0.7)'; ctx.beginPath(); ctx.arc(this.x,this.y,this.size,0,Math.PI*2); ctx.fill();}
+}
+
+function init(){
+  particlesArray=[];
+  for(let i=0;i<150;i++){particlesArray.push(new Particle());}
+}
+function animate(){
+  ctx.clearRect(0,0,canvas.width,canvas.height);
+  particlesArray.forEach(p=>{p.update(); p.draw();});
+  requestAnimationFrame(animate);
+}
+init(); animate();
+window.addEventListener('resize',()=>{canvas.width=window.innerWidth;canvas.height=window.innerHeight; init();});
+</script>
+
+</body>
+</html>
